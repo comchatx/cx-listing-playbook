@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.11
+
+- The tarball test reads `npm pack --json` as an array or as an object keyed by the package's name.
+- The pi development dependencies and `overrides` follow 1.7.0, the version cx's computer runs. The override for `@earendil-works/chord` goes: pi 1.7.0 does not install it.
+- In `research/angles/returns.md`, FBA Customer Returns report (overview) (G200453320) and FBA customer returns policy (G200379860) are labelled as read through the help hub's content call, not a public GET. A plain GET on 2026-12-02 gave only the page frame and no marked copy was found, so the statements that stand on these two pages alone are marked unverified. No skill line changes.
+- Not built: a lock on `report.sh`'s request folder against the same request run twice at once. No such run is recorded, and the loss would be one report written twice.
+
 ## 0.5.10
 
 - Twenty-five skill lines that restated FBA stock or FBA fee facts keep the clause the skill acts on and point, where installed, to @comchatx/cx-amazon-stock-playbook or @comchatx/cx-amazon-finance-playbook, which hold those facts; without them the clause stands on its own.

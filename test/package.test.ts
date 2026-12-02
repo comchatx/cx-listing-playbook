@@ -97,7 +97,8 @@ const shelf = async (root: string) => {
 /** The tarball npm would publish, unpacked: the package as a seller's pi installs it. */
 const packed = (from: string): string => {
   const out = scratch();
-  const [result] = JSON.parse(execFileSync("npm", ["pack", "--json", "--ignore-scripts", "--pack-destination", out], { cwd: from, encoding: "utf8" })) as { filename: string }[];
+  const answer = JSON.parse(execFileSync("npm", ["pack", "--json", "--ignore-scripts", "--pack-destination", out], { cwd: from, encoding: "utf8" })) as { filename: string }[] | Record<string, { filename: string }>;
+  const [result] = Array.isArray(answer) ? answer : Object.values(answer);
   execFileSync("tar", ["xzf", join(out, result!.filename), "-C", out]);
   return join(out, "package");
 };
