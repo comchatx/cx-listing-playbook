@@ -814,7 +814,7 @@ All on 2026-10-14. Help-page versions are those the content call returned on tha
     Home of the fee rules: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md (P-ful-2). "A fee event, not a listing effect" stays here.
 21. **P-inventory-and-fulfillment-21.** cx does not propose editing package-dimension attributes to lower a fee. Amazon's verified measurement sets the fee, and the remedy Amazon names is its remeasurement request in Seller Central. Sources: FBA fees reimbursement policy: Weight and dimensions; Understanding item package weight and dimensions.
 
-    Home: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md (P-ful-2). As a fact: Amazon's verified measurement, not the listing's package-dimension attributes, sets the FBA fee, and remeasurement is requested in Seller Central.
+    Home: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md (P-ful-2). As a fact: the listing's package-dimension attributes do not set the FBA fee; which measurement does, and the remedy, are the finance playbook's.
 22. **P-inventory-and-fulfillment-22.** Any price recommendation carries a fee estimate at the proposed price from the Product Fees API: by SKU once the item is at Amazon, by ASIN before. cx says the estimate is not guaranteed. Sources: getMyFeesEstimateForSKU; getMyFeesEstimateForASIN; Product Fees API.
 23. **P-inventory-and-fulfillment-23.** cx flags a proposed price that crosses a fulfillment-fee price band as a fee change. It reads the band edges from Amazon's current rate card, not from memory. Sources: 2026 US FBA fulfillment fee changes.
 

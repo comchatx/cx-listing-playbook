@@ -50,7 +50,7 @@
 ## Stock and the delivery promise
 
 - Live quantity is `fulfillmentAvailability` from `getListingsItem` (P-inventory-and-fulfillment-1; P-inventory-and-fulfillment-2); the two quantity fields, where installed: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill.
-- For FBA, units `getInventorySummaries` with `details=true` counts as fulfillable can sell, and stranded, researching, unfulfillable and inbound units cannot (P-inventory-and-fulfillment-4); whether reserved units in transfer between fulfilment centres can be bought, Amazon's texts disagree, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill.
+- For FBA, only units `getInventorySummaries` with `details=true` counts as fulfillable can sell, and stranded, researching, unfulfillable and inbound units cannot (P-inventory-and-fulfillment-4); whether reserved units in transfer between fulfilment centres can be bought, Amazon's texts disagree, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill.
 - A drop that coincides with the seller's own offer being out of stock, Inactive or not shippable is an offer problem, not a content one: an ASIN without a buyable offer is unsearchable, and such an offer cannot be featured (P-inventory-and-fulfillment-3).
 - On a SKU with FBA and MFN records, an FBA stock-out is a switch to the MFN promise, not an outage (P-inventory-and-fulfillment-16); both offers, where installed: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill.
 - The delivery promise and the Featured Offer vary with the shopper's location and Prime status, so one page view shows neither (P-inventory-and-fulfillment-18).

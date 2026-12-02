@@ -94,5 +94,5 @@
 
 - Sponsored Brands and display headlines are sentence case, Amazon rejects Title Case there, and an ad's claims must be those on the detail page. (P-title-29)
 - A Google Merchant Center feed follows Google's title rules. (P-title-36)
-- Amazon's verified measurement, not the listing's package-dimension attributes, sets the FBA fee; the remedy, where installed: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md. (P-inventory-and-fulfillment-21)
+- The listing's package-dimension attributes do not set the FBA fee; what does, and the remedy, where installed: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md. (P-inventory-and-fulfillment-21)
 - In Amazon.com.be, Dutch and English text is Amazon's translation of the French listing unless the seller supplied it. (P-marketplaces-and-languages-16)
