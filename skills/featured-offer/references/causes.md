@@ -9,7 +9,7 @@ Facts cite P-<file>-<n> in research/<angles|elements|method>/<file>.md; pointers
 - A price outside the seller's own minimum and maximum is an error or a deactivation, and a scheduled promotional price must sit inside them too (P-price-position-10).
 - An offer can be live but not featurable when priced above the competitive price threshold or far above its recent prices; Pricing Health lists the two states apart (P-price-position-2).
 - A consumer price cut below the business price is an error, and business customers then see the standard price (P-price-position-21).
-- A price change crosses fee lines that the Product Fees API's estimate at the proposed price shows (P-price-position-16).
+- A price change can cross a referral or fulfilment fee line (P-price-position-16); the estimate at a price and what it leaves out, where installed: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill.
 - Channel codes, accepted fields and shipping-template keys come from the seller-specific product-type schema, and a template is written by its `enum` key (P-inventory-and-fulfillment-15).
 - Coupons, deals and price discounts are created in Seller Central; the Promotions API only reads them (P-price-position-8).
 
@@ -26,5 +26,5 @@ Facts cite P-<file>-<n> in research/<angles|elements|method>/<file>.md; pointers
 - Project Zero is for confirmed counterfeits only (P-offer-competition-and-hijackers-10).
 - Transparency blocks uncoded or mismatched units on enrolled products and is no remedy for resale of genuine coded goods (P-offer-competition-and-hijackers-12).
 - The competitive price threshold is a price found at a retailer outside Amazon that Amazon does not name, and an outdated one is disputed through a self-service case (P-featured-offer-9).
-- When the seller is thin on stock, Amazon's stated consequences are slower promises, narrower availability and the low-inventory-level fee, against capacity limits, excess and aged-inventory costs and placement fees (P-inventory-and-fulfillment-19).
-- Stranded units carry a `stranded-reason` and an auto-removal date in the stranded inventory report (P-inventory-and-fulfillment-6).
+- Thin stock is the seller's trade-off between Amazon's stated consequences and holding costs, not a listing fix (P-inventory-and-fulfillment-19); both sides, where installed: @comchatx/cx-amazon-stock-playbook, its stock-cost and stock-out skills.
+- Stranded units carry an auto-removal date (P-inventory-and-fulfillment-6); where they are read and the removal rule, where installed: @comchatx/cx-amazon-stock-playbook, its stuck-stock skill, references/stranded.md.

@@ -29,7 +29,7 @@ Facts cite P-<file>-<n> in research/<angles|elements|method>/<file>.md; pointers
 - An offer deactivated for a potential pricing error is a different state from one live but not featurable at its price (P-price-position-2).
 - A preview's `100708` warning is an accepted update whose offer may not be featured on price (P-price-position-9).
 - A new seller on the ASIN shows as a new seller id or a changed count in the offers (P-offer-competition-and-hijackers-1).
-- An FBA stock-out with an MFN record is a switch to the MFN promise, not an outage (P-inventory-and-fulfillment-16).
+- An FBA stock-out with an MFN record is a switch to the MFN promise, not an outage (P-inventory-and-fulfillment-16); both offers, where installed: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill.
 - Since 2026-08-31 an FBM offer that puts account health at risk is deactivated alone, while the account stays in good standing (P-featured-offer-10).
 - An empty `issues` array is not proof that nothing is wrong (P-account-health-2).
 - The causes, sorted by what reaches them, are in references/causes.md.

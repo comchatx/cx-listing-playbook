@@ -30,7 +30,7 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 - A listing is healthy in a store only when its `getListingsItem` `status` holds `BUYABLE` and `DISCOVERABLE`, no `issues` item has severity `ERROR` or carries a `NOT_EXEMPT` enforcement, and the Catalog shows what was submitted (P-listing-content-and-health-3).
 - Amazon says an empty `issues` list does not represent every problem; policy removals show under Account Health's Product Policy Compliance (P-account-health-2).
 - An offer that is out of stock, Inactive or not shippable is not buyable, and such an offer cannot be featured (P-inventory-and-fulfillment-3).
-- Live quantity is `getListingsItem` `fulfillmentAvailability`; FBA fulfillable units come from `getInventorySummaries` with `details=true` (P-inventory-and-fulfillment-1).
+- Live quantity is `getListingsItem` `fulfillmentAvailability`; FBA fulfillable units come from `getInventorySummaries` with `details=true` (P-inventory-and-fulfillment-1); FBA's states, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill.
 - FBA units without an active offer are stranded and unbuyable; Amazon's remedy is fixing the listing, not shipping more units (P-listing-content-and-health-23).
 - Amazon also names these causes of lost sales or visibility that are not copy: inactive or split variation children, an approval or compliance requirement, main-image suppression and an Account Health listing-policy violation (P-listing-content-and-health-22).
 - Adult classification restricts an ASIN from All Departments search, and a main image that breaks the image rules may be removed from search (P-funnel-and-search-23).
