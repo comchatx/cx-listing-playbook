@@ -73,9 +73,9 @@ Report type names, `reportOptions` and period rules are door.md's (the amazon-sp
 ## Suppression and FBA reports
 
 - Amazon's former listings-defect report is not on its current report-type pages; store-wide suppression with reasons is in the report door.md lists for suppressed listings. (P-listing-content-and-health-21)
-- Amazon has removed FBA report types, listed on its Deprecation Schedule, so an FBA report type that once existed may not exist now; the FBA reports' current type names are door.md's. (P-inventory-and-fulfillment-25)
+- Amazon has removed FBA report types, listed on its Deprecation Schedule, so an FBA report type that once existed may not exist now; the FBA reports' current type names are door.md's, and the removals by date, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill, references/reports-and-ledger.md. (P-inventory-and-fulfillment-25)
 - The FBA Fee Preview report carries size tier, Amazon's measured dimensions and fee estimates. (P-inventory-and-fulfillment-20; P-triggers-26)
-- When the seller's weight or dimensions differ from Amazon's verified measurement, Amazon's measurement governs the fee. (P-inventory-and-fulfillment-20)
+- When the seller's weight or dimensions differ from Amazon's verified measurement, the difference is a fee question, not a listing fix; which measurement sets the fee, and remeasurement, where installed: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md. (P-inventory-and-fulfillment-20)
 
 ## Feeds for bulk changes
 

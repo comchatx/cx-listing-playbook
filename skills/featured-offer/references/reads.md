@@ -12,8 +12,8 @@ Facts cite P-<file>-<n> in research/<angles|elements|method>/<file>.md; pointers
 - `getItemOffers` returns counts by condition and channel for every offer and a capped list of individual offers, so a seller priced above the list's cheapest shows in the counts alone (P-offer-competition-and-hijackers-1).
 - `getCompetitiveSummary` with `featuredBuyingOptions` segments the holders by Prime, non-Prime and default, and may carry a competing offer's live promotions (P-offer-competition-and-hijackers-4; P-price-position-11).
 - The business featured offer is read through Product Pricing v0 with the business customer type; `getCompetitiveSummary` returns consumer offers only (P-price-position-23).
-- `getListingsItem` with `summaries`, `issues` and `fulfillmentAvailability` gives `BUYABLE` and `DISCOVERABLE`, the issues, and the live quantity (P-inventory-and-fulfillment-1; P-inventory-and-fulfillment-2).
-- For FBA, fulfillable units are those `getInventorySummaries` with `details=true` counts as fulfillable; stranded, reserved, researching, unfulfillable and inbound units are not sellable (P-inventory-and-fulfillment-4).
+- `getListingsItem` with `summaries`, `issues` and `fulfillmentAvailability` gives `BUYABLE` and `DISCOVERABLE`, the issues, and the live quantity (P-inventory-and-fulfillment-1; P-inventory-and-fulfillment-2); the quantity fields, where installed: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill.
+- For FBA, only units `getInventorySummaries` with `details=true` counts as fulfillable can sell, and stranded, researching, unfulfillable and inbound units cannot (P-inventory-and-fulfillment-4); whether reserved units in transfer between fulfilment centres can be bought, Amazon's texts disagree, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill.
 - `getMarketplaceParticipations` gives `hasSuspendedListings` per store, an account-level Inactive status that explains every listing there at once (P-sp-api-access-14).
 - The Seller Performance Report carries the account's status and policy metrics, each with Amazon's own target (P-account-health-3; P-account-health-11).
 

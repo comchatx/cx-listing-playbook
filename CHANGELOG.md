@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.10
+
+- Twenty-five skill lines that restated FBA stock or FBA fee facts keep the clause the skill acts on and point, where installed, to @comchatx/cx-amazon-stock-playbook or @comchatx/cx-amazon-finance-playbook, which hold those facts; without them the clause stands on its own.
+- Reserved units in transfer between fulfilment centres are no longer said to be unsellable: Amazon's texts disagree, and the stock playbook holds both.
+- Peak dates are Amazon's published arrival dates, read where the stock playbook says, not the season's playbook.
+- In `research/`, each moved position names its home; the promotion performance report's roles are Brand Analytics or Selling Partner Insights, from Amazon's role mappings page read 2026-12-02; the 15% Minimum Inventory Level claim points to the stock playbook's source.
+
 ## 0.5.9
 
 - Twelve sentences that restated a Brand Analytics report's own facts now point to the amazon-sp-api skill's references/door.md, which holds them from cx-amazon-sp-api 0.1.21; one is removed where a pointer already stood. What the skills do with the figures is unchanged.

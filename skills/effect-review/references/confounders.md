@@ -43,8 +43,8 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 - The effect of a stock-out or a delivery-promise change can outlast it, and an offer change shows in search only after the offer-change latency stated on Amazon's Search optimization page (P-funnel-and-search-33).
 - Handling time, shipping template, Shipping Settings Automation and fulfillment channel set the delivery promise, so a change in any of them inside a window changes the promise (P-inventory-and-fulfillment-9).
 - Amazon withholds the Seller Fulfilled Prime badge on slow promises and disables Prime offers after repeated misses (P-inventory-and-fulfillment-17).
-- Past daily stock is in the Inventory Ledger, not in today's snapshot (P-inventory-and-fulfillment-8).
-- The changed-since query of `getInventorySummaries` misses inbound changes (P-inventory-and-fulfillment-12).
+- Past daily stock is in the Inventory Ledger, not in today's snapshot (P-inventory-and-fulfillment-8); the ledger, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill.
+- The changed-since query of `getInventorySummaries` misses inbound changes (P-inventory-and-fulfillment-12); the query and report freshness, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill, references/reads-and-roles.md.
 - A shift between windows in the share carrying a fast delivery message, in the delivery-speed splits door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md) names, is a delivery-promise effect, not a content effect (P-inventory-and-fulfillment-10).
 
 ## Content others changed

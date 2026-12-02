@@ -32,8 +32,8 @@
 - For a brand owner, a new seller on the ASIN is a constraint trigger; it shows as a new `SellerId`, an offer-count jump, or `-2` (an unknown, brand-new seller) in Keepa's Buy Box seller history, and the urgent case is a new seller holding the Featured Offer (P-triggers-25).
 - Amazon sends no notice of an ASIN merge; it shows when the ASIN or parent returned differs from the one asked for (`isRedirectASIN`, `parentAsinHistory`, Catalog `relationships`) (P-triggers-24).
 - A change of rank category or browse node makes the earlier rank series incomparable (P-triggers-28).
-- Stranded units carry a `stranded-reason` and an auto-removal date in the stranded inventory report (P-inventory-and-fulfillment-6).
-- Stock risk shows in the restock and inventory planning reports and on the capacity page as a restock alert or recommended ship date, low historical days of supply or the low-inventory-level fee flag, a below-minimum inventory level, or a capacity-limit block (P-inventory-and-fulfillment-7).
+- Stranded units carry an auto-removal date (P-inventory-and-fulfillment-6); where they are read and the removal rule, where installed: @comchatx/cx-amazon-stock-playbook, its stuck-stock skill, references/stranded.md.
+- Stock risk shows as a restock alert or recommended ship date, low historical days of supply or the low-inventory-level fee flag, a below-minimum inventory level, or a capacity-limit block (P-inventory-and-fulfillment-7); their reports and columns, where installed: @comchatx/cx-amazon-stock-playbook, its restock and stock-cost skills.
 - Without a buyable offer the ASIN is unsearchable, cannot be featured and its ads stop, so a stock-out makes its window unreadable (P-funnel-and-search-9).
 - A capacity block, low days of supply or a stock-out forecast marks the window a stock-out will hit (P-triggers-27).
 
@@ -49,14 +49,14 @@
 
 ## Stock and the delivery promise
 
-- Live quantity is `fulfillmentAvailability` from `getListingsItem`; the `fulfillment_availability` attribute echoes the last submission (P-inventory-and-fulfillment-1; P-inventory-and-fulfillment-2).
-- For FBA only fulfillable units from `getInventorySummaries` are sellable, not stranded, reserved, researching, unfulfillable or inbound ones (P-inventory-and-fulfillment-4).
+- Live quantity is `fulfillmentAvailability` from `getListingsItem` (P-inventory-and-fulfillment-1; P-inventory-and-fulfillment-2); the two quantity fields, where installed: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill.
+- For FBA, only units `getInventorySummaries` with `details=true` counts as fulfillable can sell, and stranded, researching, unfulfillable and inbound units cannot (P-inventory-and-fulfillment-4); whether reserved units in transfer between fulfilment centres can be bought, Amazon's texts disagree, where installed: @comchatx/cx-amazon-stock-playbook, its stock-position skill.
 - A drop that coincides with the seller's own offer being out of stock, Inactive or not shippable is an offer problem, not a content one: an ASIN without a buyable offer is unsearchable, and such an offer cannot be featured (P-inventory-and-fulfillment-3).
-- On a SKU with FBA and MFN records, FBA inventory is used first and MFN inventory after it is depleted, so an FBA stock-out moves the offer to its MFN quantity and to a promise set by MFN handling time (P-inventory-and-fulfillment-16).
+- On a SKU with FBA and MFN records, an FBA stock-out is a switch to the MFN promise, not an outage (P-inventory-and-fulfillment-16); both offers, where installed: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill.
 - The delivery promise and the Featured Offer vary with the shopper's location and Prime status, so one page view shows neither (P-inventory-and-fulfillment-18).
-- Amazon's pages state a stock-out's immediate effects and say nothing of a lasting rank penalty; the practitioner claims of one carry no evidence (P-inventory-and-fulfillment-13).
-- Thin stock brings slower promises, narrower availability and the low-inventory-level fee, weighed against capacity limits, excess and aged-inventory costs and placement fees: the seller's trade-off (P-inventory-and-fulfillment-19).
-- A fee change after re-measurement or a tier-table change is a fee event, not a listing effect, and Amazon's measurement governs (P-inventory-and-fulfillment-20).
+- Amazon's pages state no lasting rank penalty from a stock-out (P-inventory-and-fulfillment-13); what they state and what practitioners claim, where installed: @comchatx/cx-amazon-stock-playbook, its stock-out skill.
+- Thin stock is the seller's trade-off between Amazon's stated consequences and holding costs, not a listing fix (P-inventory-and-fulfillment-19); both sides, where installed: @comchatx/cx-amazon-stock-playbook, its stock-cost and stock-out skills.
+- A fee change after re-measurement or a tier-table change is a fee event, not a listing effect (P-inventory-and-fulfillment-20); the fee rules, where installed: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill.
 - A changed size tier, read from the FBA Fee Preview report, is a margin constraint, not a listing effect (P-triggers-26).
 
 ## New sellers and brand routes

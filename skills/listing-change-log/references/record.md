@@ -46,7 +46,7 @@
 - The ASIN estimate uses catalog size (P-price-position-18).
 - A fee estimate is by SKU once the item is at Amazon and by ASIN before (P-inventory-and-fulfillment-22).
 - A fee estimate at a proposed price is not guaranteed (P-inventory-and-fulfillment-22).
-- A price that crosses a fulfillment-fee price band is a fee change, with the band edges on Amazon's current rate card (P-inventory-and-fulfillment-23).
+- A price that crosses a fulfilment-fee price band is a fee change (P-inventory-and-fulfillment-23); the bands by store and the fee at a price, where installed: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md.
 - A change that adds or removes a claim records the claim, the proof the seller named and the governing policy page (P-listing-policies-16).
 
 ## A+, Brand Story and description
@@ -84,7 +84,7 @@
 - A delete is irreversible: it takes the offer in that store, the item's relationships (all children's, for a parent), and the FBA link if a re-created listing lacks the same SKU and ASIN, while the ASIN, its reviews and its rank stay; Stop selling a product states the wait before the listing can be offered again (P-listing-writes-16).
 - Closing keeps sales history and is described as a Seller Central action; no API page in the package's research names a close operation (P-listing-writes-17).
 - A wrong product type is fixed by resubmitting the SKU with the product type Amazon suggests, and removing a parent-child relationship has no documented path but a delete (P-listing-writes-17).
-- An FBA SKU without an active offer strands its units, a deleted listing disappears from every report, and Amazon creates SKUs for mislabelled or unmatched units whose units are removed if left unlisted (P-inventory-and-fulfillment-5).
+- A deleted listing disappears from every report, and an FBA SKU without an active offer strands its units (P-inventory-and-fulfillment-5); stranding and the SKUs Amazon creates, where installed: @comchatx/cx-amazon-stock-playbook, its stuck-stock skill, references/stranded.md.
 
 ## Combined changes, promotions and Amazon-side events
 

@@ -41,9 +41,9 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 
 - The Seller Performance Report carries the metrics of the Account Health dashboard (P-account-health-11).
 - `getMarketplaceParticipations` returns `isParticipating` and `hasSuspendedListings` per store, and Amazon defines `hasSuspendedListings` as true when the seller's Listing Status is set to Inactive (P-account-health-11).
-- Stock-out precursors are a restock alert or recommended ship-by date, low historical days of supply or the low-inventory-level fee flag, a below-minimum inventory level, and a capacity-limit block, in the restock and inventory planning reports and on the capacity page (P-inventory-and-fulfillment-7).
+- Stock-out precursors are a restock alert or recommended ship-by date, low historical days of supply or the low-inventory-level fee flag, a below-minimum inventory level, and a capacity-limit block (P-inventory-and-fulfillment-7); their reports and columns, where installed: @comchatx/cx-amazon-stock-playbook, its restock and stock-cost skills.
 - They are stock risk, not a fault in the listing (P-inventory-and-fulfillment-7).
-- Stranded units carry a `stranded-reason` and an auto-removal date in the stranded inventory report (P-inventory-and-fulfillment-6).
+- Stranded units carry an auto-removal date (P-inventory-and-fulfillment-6); where they are read and the removal rule, where installed: @comchatx/cx-amazon-stock-playbook, its stuck-stock skill, references/stranded.md.
 - A capacity block, low days of supply or a stock-out forecast points to a stock-out ahead, and a stock-out that lands in a content test's window confounds the test (P-triggers-27).
 
 ## The competitor set
@@ -76,7 +76,7 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 - eComEngine and Seller Labs lock listing plans ahead of a major sale (P-seasonality-and-events-4).
 - A+ content passes the review time Amazon's A+ guide states, which the guide says is longer during periods of high volume and runs again when a rejected document is resubmitted, and then the publishing time the guide states (P-seasonality-and-events-16).
 - Running a deal does not secure the Featured Offer, and Amazon ties event stock and the Prime badge to arrival dates (P-seasonality-and-events-29).
-- In announced peak inbound periods, the inbound cut-off dates in the current season's peak readiness playbook are the last dates for FBA stock to be Prime-badge-ready for the event (P-inventory-and-fulfillment-26).
+- In announced peak periods, Amazon's published arrival dates are the last dates for FBA stock to be Prime-ready for the event (P-inventory-and-fulfillment-26); where they are read and how they changed, where installed: @comchatx/cx-amazon-stock-playbook, its stock-inbound skill, references/peak.md and references/arrival.md.
 - Event deal submission timelines are in Seller Central (the Prime Day readiness playbook that Amazon's Prime Day | Sell on Amazon page links to), and a missed deadline or a rating drop can keep a planned event deal from running (P-seasonality-and-events-11).
 - Coupons and price discounts are floored on the seller's feedback rating, deals on the seller's overall rating, and each also on the product's star rating (P-badges-and-placements-14).
 - The floors are on Coupon eligibility criteria, Amazon deals and Price discounts; Amazon changes them, and its coupon pages disagree on the coupon floor (P-badges-and-placements-14; P-seasonality-and-events-26).

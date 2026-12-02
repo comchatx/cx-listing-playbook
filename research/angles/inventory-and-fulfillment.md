@@ -501,7 +501,7 @@ O2. **eComEngine on the fee.** [opinion] Becky Trowbridge, eComEngine, "How to A
 
 - "Amazon low-inventory-level fees are not charged when a product is out of stock."
 - "The historical days of supply metric is calculated at the parent-product level." That is outdated: Amazon's page has said FNSKU since 2026-01-15 (E1).
-- She relays a claim about the Minimum Inventory Level: "Amazon noted that sellers who maintain units above this level see an average of a 15% increase in sales over four weeks". No Amazon page read here states it; the FBA inventory overview page (GTMXYZN64UJL7TT6) was not read on 2026-10-14 and has no capture under the office's capture folder (outside this repository) (see *Pages read*).
+- She relays a claim about the Minimum Inventory Level: "Amazon noted that sellers who maintain units above this level see an average of a 15% increase in sales over four weeks". No Amazon page read here states it; the FBA inventory overview page (GTMXYZN64UJL7TT6) was not read on 2026-10-14 and has no capture under the office's capture folder (outside this repository) (see *Pages read*). Since read: @comchatx/cx-amazon-stock-playbook, its restock skill, references/reports.md (R8), gives Amazon's own statement of 2023-12-19 in News_Amazon "Plan FBA inventory levels using a new metric"; no listing skill carries the figure.
 - Advice: have enough inventory at FBA "at least four weeks before your peak season begins". To avoid the fee after the season, "sell through the inventory within six weeks after it".
 
 (https://www.ecomengine.com/blog/amazon-inventory-management, read 2026-10-14; re-opened in the merge pass)
@@ -723,7 +723,7 @@ All on 2026-10-14. Help-page versions are those the content call returned on tha
 3. **Is there a lasting rank penalty after a stock-out?** Canopy and Jungle Scout assert one. Amazon's pages are silent. R2 and R3 show lasting customer effects at single retailers, not ranking effects. *Settle by* `effect-review` data around a real stock-out: Search Catalog Performance impressions and Search Query Performance impression share before, during and for several weeks after.
 4. **Can cx receive the push notifications at all?** Both inventory notifications need an SQS destination. Whether the platform will hold one is for door.md and the platform. Until then, cx polls `getInventorySummaries` and the near-real-time reports.
 5. **Is there an API for the IPI score, the capacity limit or the Capacity Monitor?** None was found in the pages read. Only `GET_FBA_OVERAGE_FEE_CHARGES_DATA` exposes `storage_limit_volume`. *Settle by* SP-API release notes, a full read of the FBA Inbound v2024-03-20 reference and the Supply Sources / AWD references, or the seller exporting the screen into the tree.
-6. **The 15% sales claim for Minimum Inventory Level** (O2) is unverified. The FBA inventory overview page that may carry it returned HTTP 400 on the content call (body not recorded) and has no capture. *Settle by* reading that page in a signed-in Seller Central session (for example through `pi-web-access`).
+6. **The 15% sales claim for Minimum Inventory Level** (O2) is unverified. The FBA inventory overview page that may carry it returned HTTP 400 on the content call (body not recorded) and has no capture. *Settle by* reading that page in a signed-in Seller Central session (for example through `pi-web-access`). Settled elsewhere: @comchatx/cx-amazon-stock-playbook, its restock skill, references/reports.md (R8), traces it to Amazon's statement of 2023-12-19.
 7. **AMZ Prep's 2025 "75%" capacity cut, five-month basis and per-product 90-day caps.** These are not on Amazon's current capacity page. *Settle by* a News_Amazon announcement or the Capacity Monitor on a real account.
 8. **When FBA runs out and an MFN record exists, what does the shopper see?** H5 says MFN fills in, and the promise then follows the MFN handling and transit times. KJ_Amazon's forum post says the badge "won't display if your FBA inventory is at zero" (I3). No Seller Central help page read states it for a dual-channel SKU (SFP aside). *Settle by* a real dual-channel SKU.
 9. **The re-measurement widget has no SP-API route in the pages read.** Open: whether a size-tier change is visible other than through the Fee Preview report's `product-size-tier` (US) and the Data Kiosk fee properties. *Settle by* diffing two Fee Preview reports a week apart on a real account.
@@ -742,16 +742,26 @@ All on 2026-10-14. Help-page versions are those the content call returned on tha
    - for FBA, fulfillable units from `getInventorySummaries` with `details=true`.
 
    Sources: My ASIN is unsearchable; Understanding Amazon listing status and seller-fulfilled inventory management; Listings Items API; listingsItems_2021-08-01.json; getInventorySummaries; fbaInventory.json; Inventory Buyability.
+
+   Home of the FBA half (fulfillable units and the states): @comchatx/cx-amazon-stock-playbook, its stock-position skill (W1, W2, W6). The offer-state half stays here.
 2. **P-inventory-and-fulfillment-2.** cx takes live quantity from `fulfillmentAvailability`, never from the `fulfillment_availability` attribute, which echoes the last submission. Sources: Listings Items API; Understanding Amazon listing status….
+
+   Home: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill (F1).
 3. **P-inventory-and-fulfillment-3.** In listing-review, a drop that coincides with the seller's offer being out of stock, Inactive or not shippable is reported as an offer problem, not a content problem: an ASIN without a buyable offer is unsearchable, and such an offer cannot be featured. No copy change is proposed for it. Sources: My ASIN is unsearchable; Becoming the Featured Offer; Understanding Amazon listing status….
 4. **P-inventory-and-fulfillment-4.** cx counts only fulfillable FBA units as sellable. It names stranded, reserved, researching, unfulfillable and inbound units separately, because shoppers cannot buy them. Sources: Inventory Buyability; FBA Inventory API; getInventorySummaries; fbaInventory.json; Fulfillment by Amazon (FBA) Reports.
+
+   Home: @comchatx/cx-amazon-stock-playbook, its stock-position skill (W1, W9, W10), which qualifies the reserved units in transfer between fulfilment centres: a moderator's post says buyable, the help page says not.
 5. **P-inventory-and-fulfillment-5.** cx never proposes deleting, closing or "cleaning up" an Inactive or unfamiliar SKU without first reading why it is inactive, its FBA units and their stranded reason.
    - An FBA SKU without an active offer strands its units.
    - A deleted listing disappears from every report.
    - Amazon itself creates SKUs for mislabelled or unmatched units, and those units are removed if left unlisted.
 
    Sources: Fix stranded inventory; Understanding Amazon listing status…; Stranded inventory required removals; Inventory Buyability.
+
+   Home of stranding and the SKUs Amazon creates: @comchatx/cx-amazon-stock-playbook, its stuck-stock skill, references/stranded.md (S1, S5). The deleted-listing clause and the rule against cleaning up stay here.
 6. **P-inventory-and-fulfillment-6.** Stranded units are a listing-fix trigger with a deadline. cx reads `stranded-reason` and the auto-removal date from the stranded inventory report and puts the fix ahead of any content work. Sources: Fix stranded inventory; Stranded inventory required removals; Fulfillment by Amazon (FBA) Reports.
+
+   Home: @comchatx/cx-amazon-stock-playbook, its stuck-stock skill, references/stranded.md (S2, S3).
 7. **P-inventory-and-fulfillment-7.** cx reads stock-out precursors as constraint triggers, from the restock and inventory planning reports and the capacity page. Each is reported as "stock risk", never as a listing problem, and cx warns before a stock-out lands in a planned test window. The precursors:
    - a restock alert or recommended ship-by / ship-in date;
    - low historical days of supply or the low-inventory-level fee flag;
@@ -759,7 +769,11 @@ All on 2026-10-14. Help-page versions are those the content call returned on tha
    - a capacity-limit block.
 
    Sources: Fulfillment by Amazon (FBA) Reports; Low-inventory-level fee; Inventory performance; FBA capacity limits.
+
+   Home of the precursors' reports and columns: @comchatx/cx-amazon-stock-playbook, its restock and stock-cost skills (R1, C11, C24). "Stock risk, not a listing problem" and the test-window warning stay here.
 8. **P-inventory-and-fulfillment-8.** For the baseline and observation windows, cx reconstructs the seller's own daily stock from the Inventory Ledger summary at daily granularity, not from today's snapshot. Any day without sellable stock is marked in the change file. Sources: Fulfillment by Amazon (FBA) Reports (Inventory Ledger Report – Summary View); Low-inventory-level fee (HDOS excludes inbound units).
+
+   Home: @comchatx/cx-amazon-stock-playbook, its stock-position skill (W27, W28).
 9. **P-inventory-and-fulfillment-9.** effect-review returns "cannot tell" for the targeted stage when the observation window holds either of these:
    - a day on which the seller's own offer had no buyable stock;
    - a change in handling time, shipping template, SSA or fulfillment channel.
@@ -773,7 +787,11 @@ All on 2026-10-14. Help-page versions are those the content call returned on tha
     - the changed-since query misses inbound changes.
 
     Sources: Notification Type Values; Understanding Amazon listing status…; getInventorySummaries; fbaInventory.json.
+
+    Home: @comchatx/cx-amazon-stock-playbook, its stock-position skill and references/reads-and-roles.md (W4, W20).
 13. **P-inventory-and-fulfillment-13.** cx does not state a lasting search-rank penalty from a past stock-out as fact. Amazon's pages state only the immediate effects, and the practitioner claims carry no evidence. Sources: My ASIN is unsearchable; Inventory performance; Decoding the Amazon Algorithm in 2026 (as the unsupported claim); Amazon Inventory Management (Jungle Scout).
+
+    Home: @comchatx/cx-amazon-stock-playbook, its stock-out skill (O20, O21).
 14. **P-inventory-and-fulfillment-14.** cx treats the delivery promise as offer configuration, which a listing-text change does not touch: the handling-time source, `lead_time_to_ship_max_days`, `merchant_shipping_group`, SSA and channel. In the change file it records the offer state at write time, each item with its source report or operation and read time:
     - that configuration;
     - fulfillable and inbound units;
@@ -784,16 +802,32 @@ All on 2026-10-14. Help-page versions are those the content call returned on tha
     Sources: Modify handling time; Manage Amazon Haul, Advanced Multiple-Offer, and Multiple-Fulfillment Use Cases; Tutorial: Retrieve Merchant Shipping Templates; Shipping Settings Automation; getInventorySummaries; Fulfillment by Amazon (FBA) Reports; getMyFeesEstimateForSKU.
 15. **P-inventory-and-fulfillment-15.** cx reads channel codes, accepted fields and shipping-template keys from the seller-specific product-type schema (`getDefinitionsProductType` with `sellerId`). It writes a template by its `enum` key, never its display name. Sources: Manage Amazon Haul…; Tutorial: Retrieve Merchant Shipping Templates.
 16. **P-inventory-and-fulfillment-16.** When a SKU carries both FBA and MFN records, cx reads an FBA stock-out as a switch to the MFN promise, not as an outage. It checks the MFN quantity and handling time before calling the offer unbuyable. Sources: Manage Amazon Haul…; Modify handling time.
+
+    Home: @comchatx/cx-amazon-stock-playbook, its fbm-and-channels skill, references/both-offers.md (F18).
 17. **P-inventory-and-fulfillment-17.** A Seller Fulfilled Prime offer's badge is an offer state: Amazon withholds it on slow promises and disables Prime offers after repeated misses. A lost badge in a window is a confounder, read from the SFP rules, not from the listing. Sources: Seller Fulfilled Prime program policy; Seller Fulfilled Prime performance requirements.
 18. **P-inventory-and-fulfillment-18.** cx does not use a single view of the detail page as evidence of the promise or the Featured Offer. Both vary with the shopper's location and Prime status, and low stock can make a product unavailable in parts of the country. Sources: Becoming the Featured Offer; Inventory Buyability.
 19. **P-inventory-and-fulfillment-19.** When the seller is thin on stock, cx names Amazon's stated consequences: slower delivery promises, narrower availability and the low-inventory-level fee. It also names the opposing pressures: capacity limits, excess and aged-inventory costs, and placement fees. cx presents these as the seller's trade-off, not as a listing fix. Sources: Low-inventory-level fee; Inventory Buyability; FBA capacity limits; Inventory performance; FBA inbound placement service fee.
+
+    Home of both sides of the trade-off: @comchatx/cx-amazon-stock-playbook, its stock-cost and stock-out skills (C11, C24, C29, O2). "The seller's trade-off, not a listing fix" stays here.
 20. **P-inventory-and-fulfillment-20.** A change in FBA fees after a re-measurement or a tier-table change is reported as a fee event, not as a listing effect or listing problem. cx reads the size tier and measured dimensions from the FBA Fee Preview report (within the request limit the FBA Reports page states for it) or Data Kiosk economics. It states that Amazon's measurement governs and names Amazon's re-measurement route. Sources: Product dimensions and volume; FBA fees reimbursement policy: Weight and dimensions; Understanding item package weight and dimensions; Product size tiers; Fulfillment by Amazon (FBA) Reports; analytics_economics_2024_03_15.graphql.
+
+    Home of the fee rules: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md (P-ful-2). "A fee event, not a listing effect" stays here.
 21. **P-inventory-and-fulfillment-21.** cx does not propose editing package-dimension attributes to lower a fee. Amazon's verified measurement sets the fee, and the remedy Amazon names is its remeasurement request in Seller Central. Sources: FBA fees reimbursement policy: Weight and dimensions; Understanding item package weight and dimensions.
+
+    Home: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md (P-ful-2). As a fact: the listing's package-dimension attributes do not set the FBA fee; which measurement does, and the remedy, are the finance playbook's.
 22. **P-inventory-and-fulfillment-22.** Any price recommendation carries a fee estimate at the proposed price from the Product Fees API: by SKU once the item is at Amazon, by ASIN before. cx says the estimate is not guaranteed. Sources: getMyFeesEstimateForSKU; getMyFeesEstimateForASIN; Product Fees API.
 23. **P-inventory-and-fulfillment-23.** cx flags a proposed price that crosses a fulfillment-fee price band as a fee change. It reads the band edges from Amazon's current rate card, not from memory. Sources: 2026 US FBA fulfillment fee changes.
+
+    Home: @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md (P-ful-25).
 24. **P-inventory-and-fulfillment-24.** cx reads fee rates, peak periods and surcharges from Amazon's current fee pages or preview tools at run time. A fee-period boundary inside a window is a margin event. Fees are charged at the ship date. Sources: 2026 US FBA fulfillment fee changes; FBA fulfillment fees; Fee and Economics Preview report; analytics_economics_2024_03_15.graphql.
+
+    Home of the fee half (fulfilment fees, ship-date rates, fee-change dates): @comchatx/cx-amazon-finance-playbook, its fees-and-charges skill, references/fulfilment-charges.md (P-ful-1, P-ful-22). Home of the holding-cost half (storage, aged, low-inventory, overage, placement, removal): @comchatx/cx-amazon-stock-playbook, its stock-cost skill.
 25. **P-inventory-and-fulfillment-25.** cx uses only current FBA report types, never a removed one. Sources: SP-API Deprecation Schedule; Fulfillment by Amazon (FBA) Reports.
+
+    Home: @comchatx/cx-amazon-stock-playbook, its stock-position skill, references/reports-and-ledger.md (W25).
 26. **P-inventory-and-fulfillment-26.** During Amazon's announced peak inbound periods, cx treats the published inbound cut-off dates as the last dates by which FBA stock is expected to be Prime-badge-ready for the event. It reads those dates from the current season's playbook. Sources: Q4 2026 peak readiness playbook.
+
+    Home: @comchatx/cx-amazon-stock-playbook, its stock-inbound skill, references/peak.md and references/arrival.md (I9, I24, I25), which read the dates from Amazon's posts, the 2026-10-30 relaxation among them.
 
 **The seat's own (not for a skill)**
 
