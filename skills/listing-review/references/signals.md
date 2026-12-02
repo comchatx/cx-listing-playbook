@@ -8,7 +8,7 @@
 
 - In Search Query Performance, a fall in `searchQueryVolume` or the query totals is demand; a fall in the ASIN's `asin*Share` while totals hold is competition or the listing (P-triggers-3; P-competitor-discovery-3). The query totals (`searchQueryVolume`, `totalQueryImpressionCount`, `totalClickCount`, `totalPurchaseCount`) carry the market's own movement; the ASIN's share removes it and its raw counts do not (P-search-query-performance-6).
 - Impression, click, cart-add and purchase share are each the ASIN's count over the query total, and a share that falls between two adjacent stages names the stage that dropped (P-search-query-performance-1).
-- Search Query Performance holds only top queries and only search-results-page actions, so its rows do not add up to Search Catalog Performance or the Business Report (P-search-query-performance-8).
+- Search Query Performance's rows do not add up to Search Catalog Performance or the Business Report, for the queries and the actions it holds (door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md)) (P-search-query-performance-8).
 - Published research on Amazon search (Yang et al.) finds its ranking shifts with season, so impressions and sessions can drop with no listing change; query volume for the core queries over the same weeks (Search Query Performance `searchQueryVolume`, Search Terms `searchFrequencyRank`) shows whether demand moved (P-seasonality-and-events-10).
 - Repriced offers can change many times a day, so competitor price and Featured Offer moves show in Keepa's history arrays and `stats`, not in two snapshots (P-triggers-5; P-competitor-set-11).
 - The seller's own promotions in a window (Promotions API) confound any market or listing reading (P-triggers-22).

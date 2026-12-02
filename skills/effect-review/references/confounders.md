@@ -30,9 +30,9 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 - Amazon's pages disagree on the role that dataset needs; the first `createQuery` under the seller's credential settles it, and where it is refused ad spend is unread (P-effect-measurement-23; P-seasonality-and-events-27).
 - Dynamic and rule-based bids follow Amazon's estimate of conversion likelihood, so part of the ad response can be a consequence of the listing change, and subtracting it biases the estimate of the change's total effect (P-paid-keywords-17). A person's bid, budget, target, negative, campaign-state or strategy edit is not a consequence of the change (P-paid-keywords-17).
 - Under `MANUAL` bids with no manual edits the measured effect is closer to the listing's own; under dynamic bidding it includes the ads' response (P-paid-keywords-18).
-- Search Query Performance and Search Catalog Performance count organic and Sponsored Products results from the search results page, exclude widgets, and do not say whether Sponsored Brands or Display count (P-funnel-and-search-19; P-own-traffic-funnel-22).
+- What Search Query Performance and Search Catalog Performance count, Sponsored Products results among it, is in door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md) (P-funnel-and-search-19; P-own-traffic-funnel-22).
 - Amazon does not split those counts, so an ads change on the same queries moves the "search" figures (P-paid-keywords-11; P-search-terms-26; P-effect-measurement-28).
-- Amazon advises against comparing Brand Analytics metrics with same-named figures in advertising dashboards or other reports (P-paid-keywords-19; P-search-query-performance-4).
+- Amazon's advice on comparing Brand Analytics metrics with same-named figures elsewhere is in door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md) (P-paid-keywords-19; P-search-query-performance-4).
 - Sponsored Products and Sponsored Brands campaigns are auto-enrolled in Sponsored prompts, charged as CPC from the store's general-availability date in Amazon Ads' announcement, and Economics `ads` does not separate prompt spend (P-ai-shopping-surfaces-7; P-amazon-change-calendar-11).
 - Sponsored Brands and display attributed conversions are counted under different view-attribution rules before and after the date on Amazon's View Attribution Updates for Amazon Store ads page (P-off-listing-traffic-8).
 
@@ -45,7 +45,7 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 - Amazon withholds the Seller Fulfilled Prime badge on slow promises and disables Prime offers after repeated misses (P-inventory-and-fulfillment-17).
 - Past daily stock is in the Inventory Ledger, not in today's snapshot (P-inventory-and-fulfillment-8).
 - The changed-since query of `getInventorySummaries` misses inbound changes (P-inventory-and-fulfillment-12).
-- Search Catalog Performance splits impressions and purchases by delivery-speed message, and Search Query Performance has the same split by query, so a shift between windows in the share carrying a fast message is a delivery-promise effect, not a content effect (P-inventory-and-fulfillment-10).
+- A shift between windows in the share carrying a fast delivery message, in the delivery-speed splits door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md) names, is a delivery-promise effect, not a content effect (P-inventory-and-fulfillment-10).
 
 ## Content others changed
 

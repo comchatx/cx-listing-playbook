@@ -55,7 +55,7 @@
 - A bullet change shows in unit session percentage with orders (P-bullet-points-18).
 - A description change shows in sessions and `unitSessionPercentage` from Sales and Traffic, and the dataset splits sessions by device (`browserSessions`, `mobileAppSessions`) but not `unitSessionPercentage` (P-description-29).
 - An A+ change shows in unit session percentage over all sessions, together with orders, from the same source in both windows (P-a-plus-content-12).
-- For a seller with the Brand Representative role, a search-terms change shows in Search Query Performance's `asinImpressionCount` and `asinImpressionShare` for the targeted queries, plus orders (P-search-terms-14).
+- Where the seller's connection can get Search Query Performance (door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md)), a search-terms change shows in Search Query Performance's `asinImpressionCount` and `asinImpressionShare` for the targeted queries, plus orders (P-search-terms-14).
 - Without the Brand Representative role no per-query exposure report exists for the ASIN, so a search-terms review rests on the seller's own orders and sessions and usually ends "cannot tell" (P-search-terms-27).
 
 ## Controls and their limits

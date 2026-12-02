@@ -20,8 +20,7 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 - Amazon's files use similar names for ratios over different denominators: page views, glance views, sessions, impressions or clicks (P-funnel-and-search-20).
 - In Business Reports, the Detail Page Sales and Traffic view sums page views only over days with sales, while the by Child Item view sums them over the whole range (P-own-traffic-funnel-16).
 - CTR is clicks over impressions (P-own-traffic-funnel-6).
-- Search Query Performance's `totalClickRate`, `totalCartAddRate` and `totalPurchaseRate` divide by search query volume, so they are not CTR or conversion (P-search-query-performance-3).
-- Brand Analytics search impressions, clicks and purchases count organic and Sponsored Products results on the search results page and leave out widgets (P-own-traffic-funnel-22).
+- Search Query Performance's `totalClickRate`, `totalCartAddRate` and `totalPurchaseRate` are not CTR or conversion: what each divides by is in door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md) (P-search-query-performance-3).
 
 ## Daily series per ASIN
 
@@ -60,7 +59,7 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 - Keepa and Catalog Items expose only public keyword attributes (item type, target audience, uses), not `generic_keyword`, so neither shows a competitor's search terms (P-search-terms-16).
 - Business Reports, Search Query Performance, Search Catalog Performance and the Data Kiosk sales-and-traffic and seller-analytics datasets have no field for traffic from a shopping assistant, and Brand Analytics impressions are defined on the search results page (P-ai-shopping-surfaces-5).
 - Suppression, Detail Page Sales and Traffic by parent or child, Product Opportunity Explorer's review and return topics, and the seller's own content each have an API source: Listings Items `issues`, the Sales and Traffic report or Data Kiosk, the Customer Feedback API, `getListingsItem` (P-seller-central-only-tools-2).
-- Repeat purchase and market basket data are in the Brand Analytics reports door.md lists, which answer only for a Brand Registry seller with the Brand Analytics role (P-own-traffic-funnel-20).
+- Repeat purchase and market basket data are in the Brand Analytics reports door.md lists, with who can get each (P-own-traffic-funnel-20).
 - Demographics, Customer Loyalty Analytics, Category insights and ASIN Benchmarking exist only as the console screen or its export (P-own-traffic-funnel-20).
 - Amazon's `BRANDED_ITEM_CONTENT_CHANGE` notification tells a brand owner that content on a branded ASIN changed, and says only that some content changed, not what (P-description-13; P-images-and-video-10).
 - Amazon's content-change and other event signals reach only an AWS destination, so a watch from the box sees a change as a difference between dated reads (P-triggers-12).
