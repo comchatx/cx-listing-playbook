@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.9
+
+- Twelve sentences that restated a Brand Analytics report's own facts now point to the amazon-sp-api skill's references/door.md, which holds them from cx-amazon-sp-api 0.1.21; one is removed where a pointer already stood. What the skills do with the figures is unchanged.
+- The effect review's Search Query Performance condition is the connection's access to the report, not the Seller Central Brand Representative role.
+
 ## 0.5.8
 
 - `comchatx.builds[].why` names why the package needs Amazon SP-API, in both languages: "Reads your listings and reports, and sends the changes." / 「用于读取你的 listing 和报告，并提交修改。」.

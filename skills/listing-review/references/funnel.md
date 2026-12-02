@@ -6,7 +6,7 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 
 - A listing's sales pass the stages findable, exposure, click-through, conversion and the offer, and each shows in a named file and field (P-funnel-and-search-1).
 - For search traffic, purchases are impressions times click rate times conversion rate by the Search Catalog Performance report's definitions; for all traffic, units are sessions times unit session percentage by the Sales and Traffic report's; the two conversion rates are different measures (P-funnel-and-search-2).
-- Search Query Performance and Search Catalog Performance count organic and Sponsored Products results on the search results page only, exclude widgets, and do not say whether Sponsored Brands or Sponsored Display are counted (P-funnel-and-search-19).
+- Which results and which page Search Query Performance and Search Catalog Performance count is in door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md) (P-funnel-and-search-19; P-own-traffic-funnel-22).
 
 ## Which element serves which stage
 

@@ -16,7 +16,7 @@ Each sentence ends with the research item it rests on: P-<file>-<n> is in the pa
 ## Same field, same file
 
 Amazon's "conversion" figures are different ratios in different files: units over sessions, search purchases over search clicks, search purchases over impressions, and Manage Your Experiments' purchases per unique visitor. (P-effect-measurement-24)
-Amazon's Search Query Performance dashboard advises against comparing metric names across dashboards. (P-effect-measurement-24)
+Amazon's advice against comparing metric names across dashboards is in door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md). (P-effect-measurement-24)
 In the seller analytics dataset, `conversationRatePct` is deprecated in favor of `conversionRatePct`. (P-effect-measurement-24)
 A difference read across two different fields, or across the same name in two files, can come from the change of definition alone and is not a move of the listing. (P-effect-measurement-24)
 Featured-offer share has two fields, each defined in its own schema: `featureOfferPct` over glance views and `buyBoxPercentage` over page views where the buy box appeared. (P-effect-measurement-44)
@@ -38,7 +38,7 @@ A segment is valid only if it was declared in advance and is defined by somethin
 
 ## Search Query Performance alone
 
-- Search Query Performance shows the search-results stage only, mixes organic and Sponsored Products results, and covers top queries only, so it alone does not show a bullet change held; its reading is in whole Sunday-to-Saturday weeks after the change shows. (P-bullet-points-19)
+- Search Query Performance alone does not show a bullet change held, for the stage, the results and the queries it counts (door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md)); its reading is in whole weeks after the change shows. (P-bullet-points-19)
 
 ## Guardrails
 

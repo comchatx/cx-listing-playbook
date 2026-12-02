@@ -23,7 +23,7 @@ Report type names, `reportOptions` and period rules are door.md's (the amazon-sp
 
 ## Periods
 
-- A Brand Analytics search report request whose range breaks the report's period rule (door.md's) is accepted by `createReport` and then ends `FATAL`. (P-search-query-performance-7)
+- What a Brand Analytics search report request whose range breaks the report's period rule does is in door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md). (P-search-query-performance-7)
 - Amazon states a time after a week's close within which that week's Brand Analytics search data is generally available; door.md holds that timing. (P-search-query-performance-22)
 - A Sales and Traffic period that ends in the future is partial. (P-report-lifecycle-9)
 - The dates Data Kiosk returns can differ from those asked, after the weekly or monthly roll-back and the availability cap, and a null for a recent day means not yet available, not zero. (P-report-lifecycle-16)
@@ -39,7 +39,7 @@ Report type names, `reportOptions` and period rules are door.md's (the amazon-sp
 
 - A 403 on a report type, or a Data Kiosk authorization error, means the connection lacks the role for that data; another report name does not change that. (P-report-lifecycle-19)
 - The Brand Analytics role covers Search Query Performance, Search Catalog Performance, Search Terms, Sales and Traffic and coupons; Selling Partner Insights covers seller performance and seller promotion reports. (P-sp-api-access-6)
-- Brand Analytics reports have two gates, the application's role and the seller's Brand Registry status (plus brand representative for Search Terms). (P-sp-api-access-7)
+- Who can get each Brand Analytics report is in door.md's Brand Analytics reports (the amazon-sp-api skill's references/door.md). (P-sp-api-access-7)
 - Amazon's pages disagree on the role for the Economics dataset: Selling Partner Insights in Amazon's correction on Data Kiosk role requirements, Brand Analytics on Role Mappings and the Data Kiosk API page. (P-sp-api-access-6)
 - The seller analytics `returns` and `defects` groups are gated by a PAAM right no Amazon page maps to a role. (P-returns-22)
 - A Data Kiosk `createQuery` authorization error names the refused field and means that field is not open to this connection, not that its value is zero. (P-sp-api-access-8)
