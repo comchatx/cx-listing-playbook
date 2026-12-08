@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.12
+
+- `comchatx.builds` no longer lists `@comchatx/cx-listing-watch`, `cx-amazon-seller`: nothing in the package uses them.
+
 ## 0.5.11
 
 - The tarball test reads `npm pack --json` as an array or as an object keyed by the package's name.
