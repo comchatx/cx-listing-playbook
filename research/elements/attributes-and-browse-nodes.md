@@ -714,7 +714,7 @@ Gap fill 2026-10-14: no published research was read on price-per-unit display, c
 
 1. **Can a seller change a listing's product type through `patchListingsItem` or `putListingsItem` with a different `productType`?** Amazon's pages are silent. Staff say "sometimes"; AMALYTIX says no.
    - Settled by `VALIDATION_PREVIEW` on a sandbox-safe SKU, or by Amazon's "Listings Items API" FAQ if it adds the case.
-   - On this line, only after Jack's word on preview against the real store.
+   - On this line, only after the office's word on preview against the real store.
 2. **Can `recommended_browse_nodes` and `item_type_keyword` be changed on an existing ASIN, and is that field `editable`?** Amazon's LUGGAGE examples mark both `"editable": true`; whether that holds for other product types, and whether an edit on an ASIN the seller does not own the brand of reaches the Catalog, is not settled. Settled by reading `editable` on both properties in the first real `getDefinitionsProductType` for the test SKU's type, and the Catalog `classifications` after a write.
 3. **How refinements actually show up in the browse-tree report.**
    - Amazon's page example shows an empty `refinementsInformation`. Whether production files fill `refinementAttribute` with schema attribute names (`color`, `material`) or with legacy names is unknown.

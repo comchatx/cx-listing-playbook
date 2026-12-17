@@ -506,7 +506,7 @@ The session's web-search budget ran out partway through the research. Pages not 
 ## Open questions
 
 1. **What does the live US "Use search terms effectively" page say today?** Is the figure 249, 250 or something else? Do spaces count? Is it still all-or-nothing? (As first asked: a plain fetch of the live page and the archived copies since 2023 return only the JavaScript shell, so the text seemed to need a signed-in reader. That was the route, not a sign-in wall: the body is served without sign-in by the help hub's content call.)
-   - First proposed settlement: the seller (or Jack, signed in) opens G23501 and "Keyword attributes explained" and pastes the text. SellerSprite also cites a "G201047930" page under that name.
+   - First proposed settlement: the seller (or the office, signed in) opens G23501 and "Keyword attributes explained" and pastes the text. SellerSprite also cites a "G201047930" page under that name.
    - **Gap fill 2026-10-14: settled.** The live US page (G23501 v14) states no figure, says spaces and punctuation are not counted, and has no over-limit FAQ; the live "Keyword attributes explained" (v4) gives 249 and "completely ignored"; G10471 (v13) gives "less than 250 bytes". G201047930 serves no topic. Every other marketplace's live page states its own figure (§F1–F3).
 2. **Is a value longer than the stated indexing limit, but accepted by the schema (500–2000 bytes), indexed at all? In part? Or does it make the whole field ignored?** No Amazon page read today answers this. Staff replies keep saying 249.
    - Settle it: Amazon's current help page. Failing that, a deliberate test on a seller's low-stakes ASIN, which while it runs changes data hidden from shoppers and the ASIN's search eligibility, with indexing not guaranteed: two values, one term only in the tail, then SQP impressions for that term.
@@ -517,7 +517,7 @@ The session's web-search budget ran out partway through the research. Pages not 
 5. **Does the US schema accept an `es_US` language tag for search terms, and are such terms indexed for Spanish queries?**
    - Settle it: the US schema's `language_tag` enum, then the help page.
 6. **Is the "ASIN + keyword" search a valid indexing test under semantic retrieval?** And may cx ask the seller to run it, given that cx must not scrape result pages?
-   - Settle it: Jack's ruling on the method. Amazon has published no indexing API.
+   - Settle it: the office's ruling on the method. Amazon has published no indexing API.
 7. **Amazon's category style guides (PDF) and the 2017–2018 Seller Forums announcement of the single-field change were not read.** The search budget ran out.
    - Settle it: a later search session.
    - Gap fill 2026-10-14: partly settled. The live pages carry the five-to-one history and "up to 5,000 bytes" but no date (§F1, §F2). The Quick Start Style Guide (2018) has no search-terms section (§F10). Category style guides and the dated announcement remain unread; the web-search budget ran out again.

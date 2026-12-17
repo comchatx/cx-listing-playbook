@@ -4,7 +4,7 @@ This directory is the research base for the pi package cx-listing-playbook: the 
 
 ## How to read this
 
-- Start with the positions below: they are what the skills will say and do, numbered L, W, C, E, S and T so Jack can answer by number.
+- Start with the positions below: they are what the skills will say and do, numbered L, W, C, E, S and T so the office can answer by number.
 - Each position names the file and P-id that carries its sources; `P-<file>-N` is in that file's *Positions* section, and the pages behind it are in the same file's *Pages read* table.
 - Figures are for human readers and are stated by no skill: they sit under *Facts for human readers only*, and a skill reads the schema, the page or the seller's console at run time instead.
 
@@ -64,7 +64,7 @@ Every research file has one layout: what it covers; Amazon's rules; what practit
 | listing-create.md | creating a listing: stores, new item against existing ASIN, product type and schema, identity and GTIN exemption, the request, variations, preview, write, read-back, sandbox, Build International Listings | none (write path) | listing-create |
 | listing-policies.md | claims, restricted words, regulators' rules, post-acceptance issues | all (policy gate) | writing.md; listing-change-log |
 | listing-writes.md | schema conformance, preview, patch and put, feeds, deletes, recording a write | none (write path) | writing.md; listing-change-log |
-| playbook-defaults.md | three lines the charter once held as rules and Jack moved into the playbook on 2026-08-27 as defaults: how a series is shown after a chart, A+ as conversion knowledge, the store's language as the default the seller's word overrides | none (method) | listing-review; listing-create |
+| playbook-defaults.md | three lines the charter once held as rules and were moved into the playbook on 2026-08-27 as defaults: how a series is shown after a chart, A+ as conversion knowledge, the store's language as the default the seller's word overrides | none (method) | listing-review; listing-create |
 | report-lifecycle.md | report and Data Kiosk lifecycles: create, poll, terminal statuses, documents, pagination, schedules, cancels, rate limits, landed receipts | none (data path) | scripts/report.sh; effect-review |
 | seller-central-only-tools.md | MYE, RLC, VOC, Seller Assistant and other tools without an API; how handoffs are kept | all | listing-review; effect-review; /listing-watch |
 | sp-api-access.md | roles, rate limits, 429s, account identity | none (access) | scripts/report.sh; listing-review |
@@ -538,12 +538,12 @@ Every figure below was read on 2026-10-14 on the page named. No skill states the
 
 ## Open questions
 
-### For Jack's word
+### For the office's word
 
 - **The content call.** May the help hub's undocumented content call have any standing use, at research or at run time? Until ruled, no further pages are fetched through it. (help-page-access OQ1; the office rules.)
 - **Is a preview a write?** Ruled by brief 2026-10-26-87: a preview (`putListingsItem` or `patchListingsItem` with `mode=VALIDATION_PREVIEW`) persists nothing (P-listing-writes-5), so it is sent as any read is; a write without the mode is a real submission: Amazon validates and processes it and may answer `INVALID`, and whether the listing becomes buyable or discoverable shows only on the later read-back (R6, R8).
 - **Acceptable Use Policy.** How does AUP 4.3 bear on Keepa use and on recommending third-party tools?
-- **Brand Analytics terms.** May Brand Analytics figures be kept in change files and reports under the Brand Analytics Terms and Conditions (P-own-traffic-funnel-23)? (Jack, or counsel.)
+- **Brand Analytics terms.** May Brand Analytics figures be kept in change files and reports under the Brand Analytics Terms and Conditions (P-own-traffic-funnel-23)? (The office, or counsel.)
 - **Selling Partner plugin.** Is the Selling Partner plugin in scope for the box?
 - **Amazon Ads source.** Will there be an Ads source (an MCP server or a gated door), or the seller's word only? Spend is covered by E22 where Economics is open.
 - **Notification destination.** Should the box ever get an SQS or EventBridge destination? Until then every watch pulls (T6). (A platform ruling.)
@@ -554,7 +554,7 @@ Every figure below was read on 2026-10-14 on the page named. No skill states the
 - **Hybrid brands.** Will a second, vendor authorization be sought for hybrid brands? (The office.)
 - **Competitor review topics.** May `getItemReviewTopics` be called on competitor ASINs?
 - **"ASIN + keyword" check.** May cx test whether an ASIN is found for a keyword on the public site, given the Conditions of Use and robots.txt (P-search-rank-and-volume-7, search-terms OQ6)?
-- **Economics query.** May a Data Kiosk Economics query be run under Jack's word to settle ad dating and role?
+- **Economics query.** May a Data Kiosk Economics query be run under the office's word to settle ad dating and role?
 - **Images.** Can the box model view images, and may it fetch the image CDN under PRODUCT.md §7? (The office.)
 - **Controlled tests on a live ASIN.** Ruled by ComChatX decision D233 (2026-10-25): when to ask the seller is the model's judgement. A description-token test changes that ASIN's description while it runs. A search-terms-tail test changes data hidden from shoppers and the ASIN's search eligibility, with indexing not guaranteed.
 - **Category style guides and the calendar.** Should dated category style guides and a machine-readable event calendar be kept in the tree?
@@ -581,7 +581,7 @@ Every figure below was read on 2026-10-14 on the page named. No skill states the
 
 ### Pages that stayed unreachable
 
-The pages below were not read in this session by any route. *Settles:* a signed-in read by the seller or Jack, an archive copy the fetch tool can open, or the page's real address.
+The pages below were not read in this session by any route. *Settles:* a signed-in read by the seller or the office, an archive copy the fetch tool can open, or the page's real address.
 
 | group | pages |
 |---|---|
