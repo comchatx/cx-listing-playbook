@@ -280,7 +280,7 @@ RULES (the API's contract):
 
 1. **The sales-rank refresh interval and order lag, in Amazon's help.** Settled 2026-10-14: the Sales Rank FAQ (G202059240 v2, read from its capture) states both (section A). Left here so the numbering holds.
 2. **Whether the Search Terms report can be filtered without downloading the whole marketplace file**, and how large it is for one week in US. Settled by the first real `createReport` of that type. The day-1 run created one with a 30-day window (202) that was never read through.
-3. **Whether `getItemReviewTopics` answers for a competitor's ASIN** or only for the caller's brand. The model does not say. Settled by one call on a competitor ASIN, once Jack rules the call allowed.
+3. **Whether `getItemReviewTopics` answers for a competitor's ASIN** or only for the caller's brand. The model does not say. Settled by one call on a competitor ASIN, once the office rules the call allowed.
 4. **Whether Product Opportunity Explorer still shows launch counts** ("new products launched, past 180 days"). The only source read is second-hand, from 2021/2024. Settled by a signed-in look at a niche's Insights tab.
 5. **Whether the Listings read returns the seller's submitted relationships while Catalog returns the live family**, so that a mismatch flags an outside change. Settled by reading both for one parent of the seller's own.
 6. **Keepa `variations`: 50 or 4000 per parent.** The Java client and the web docs disagree. Amazon's own 4,000-child figure is a display limit on the detail page, not Keepa's array size. Settled by one raw `/product` on a large parent: count the array.
